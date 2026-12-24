@@ -23,7 +23,7 @@ export default function App() {
 
   return (
     <>
-      <a className="pular" href="#conteudo">Pular para o conteúdo</a>
+      <a className="pular" href="#conteudo">Pular para o conteúdo.</a>
       <header className="topo">
         <button ref={botao} className="abrir-menu" aria-expanded={menu} aria-controls="menu" onClick={() => setMenu(!menu)}>
           {menu ? 'Fechar' : 'Anos'}
