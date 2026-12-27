@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { anos, porCodigo } from '../dados.js'
+import { etapas, porCodigo } from '../dados.js'
 import useTitulo from '../componentes/useTitulo.js'
 
 const SUGESTOES = ['EF01MA06', 'EF04MA09', 'EF06MA16', 'EF08MA08']
@@ -11,16 +11,21 @@ export default function Inicio() {
       <section className="abre">
         <h1>Escolha seu ano, imprima e treine</h1>
         <p>Cada assunto traz a habilidade da BNCC que você vai praticar e listas de exercícios em PDF, com gabarito para conferir depois.</p>
-        <ol className="regua" aria-label="Anos do Ensino Fundamental">
-          {anos.map((a) => (
-            <li key={a.ano}>
-              <Link to={a.rota} className={a.comListas ? 'pronto' : ''}>
-                <strong>{a.ano}º</strong>
-                <span>{a.comListas ? `${a.comListas} assuntos com listas` : 'listas em preparação'}</span>
-              </Link>
-            </li>
-          ))}
-        </ol>
+        {etapas.map((e) => (
+          <div className="etapa" key={e.nome}>
+            <h2>{e.nome}</h2>
+            <ol className="regua" aria-label={`Anos do ${e.nome}`}>
+              {e.anos.map((a) => (
+                <li key={a.id}>
+                  <Link to={a.rota} className={a.comListas ? 'pronto' : ''}>
+                    <strong>{a.ano}º</strong>
+                    <span>{a.comListas ? `${a.comListas} assuntos com listas` : 'listas em preparação'}</span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
       </section>
       <section className="bloco">
         <h2>Alguns assuntos para começar</h2>

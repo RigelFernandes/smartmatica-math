@@ -1,8 +1,9 @@
 # SmartMatICA Matemática
 
-Site de listas de exercícios em PDF para o Ensino Fundamental, organizado por ano escolar e por habilidade da BNCC. A criança escolhe o assunto, baixa a lista, imprime e confere no gabarito.
+Site de listas de exercícios em PDF para o Ensino Fundamental e o Ensino Médio, organizado por ano escolar e por habilidade da BNCC. A criança escolhe o assunto, baixa a lista, imprime e confere no gabarito.
 
 - 247 habilidades (1º ao 9º ano), cada uma com 6 listas e 6 gabaritos: listas 1 e 2 Aquecimento, 3 e 4 Prática, 5 e 6 Desafio.
+- Ensino Médio: as mesmas 43 habilidades (EM13MAT101 a EM13MAT511) se repetem nos três anos, em `/1-ano-medio` a `/3-ano-medio`. As páginas estão prontas, mas ainda não há gerador nem PDFs. Cada PDF, identificado pelo código, serve aos três anos.
 - Responda e escreva em português do Brasil. Textos do site e das questões usam linguagem simples, para crianças.
 - A página principal (smartmatica.com) é outro repositório, na pasta `../home`. O texto dos cursos fica em `../home/src/cursos.js`.
 
@@ -30,6 +31,7 @@ node --input-type=module -e "import { montar } from './scripts/gerar-pdfs.mjs'; 
 | Caminho | Conteúdo |
 |---|---|
 | `src/data/bncc.json` | Habilidades: `codigo`, `ano`, `titulo` (curto e fácil), `unidade`, `objetos`, `texto` (oficial da BNCC, não alterar) |
+| `src/data/bncc-medio.json` | Habilidades do Ensino Médio: `codigo`, `titulo`, `unidade` (competência específica), `texto` (oficial da BNCC, não alterar) |
 | `src/data/listas.json` | Listas que aparecem no site. Escrito pelo gerador |
 | `src/paginas/`, `src/componentes/`, `src/estilo.css` | Páginas, menu, busca e estilo |
 | `public/pdfs/<CODIGO>/` | `<CODIGO>-lista-N.pdf` e `<CODIGO>-lista-N-gabarito.pdf` |

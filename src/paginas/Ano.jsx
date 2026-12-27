@@ -6,12 +6,12 @@ import NaoEncontrada from './NaoEncontrada.jsx'
 export default function Ano() {
   const { ano } = useParams()
   const a = anos.find((x) => x.rota === `/${ano}`)
-  useTitulo(a ? `Matemática do ${a.ano}º ano` : 'Página não encontrada')
+  useTitulo(a ? `Matemática do ${a.nome}` : 'Página não encontrada')
   if (!a) return <NaoEncontrada />
   return (
     <>
       <div className="cabeca">
-        <h1>{a.ano}º ano</h1>
+        <h1>{a.nome}</h1>
         <p>{a.comListas ? `${a.habilidades.length} assuntos, todos com listas para baixar.` : `${a.habilidades.length} assuntos. As listas em PDF deste ano estão em preparação; você já pode ler o que cada habilidade pede.`}</p>
       </div>
       {a.unidades.map((u) => (

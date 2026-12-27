@@ -26,7 +26,7 @@ export default function Busca() {
           <p role="status">{achados.length ? `${achados.length} ${achados.length > 1 ? 'habilidades' : 'habilidade'}` : 'Nada encontrado. Tente outra palavra, como “ângulo” ou “gráfico”.'}</p>
           <ul>
             {achados.slice(0, 8).map((h) => (
-              <li key={h.codigo}><Link to={h.rota}><b>{h.codigo}</b> {h.titulo} <small>{h.ano}º ano{h.listas.length ? ', com listas' : ''}</small></Link></li>
+              <li key={h.codigo}><Link to={h.rota}><b>{h.codigo}</b> {h.titulo} <small>{h.serie.endsWith('-medio') ? 'Ensino Médio' : `${h.ano}º ano`}{h.listas.length ? ', com listas' : ''}</small></Link></li>
             ))}
           </ul>
         </div>

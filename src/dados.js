@@ -1,27 +1,43 @@
 import bncc from './data/bncc.json'
+import medio from './data/bncc-medio.json'
 import listas from './data/listas.json'
 
 export const HOME = import.meta.env.VITE_HOME_URL ?? 'https://smartmatica.com'
 export const ORDEM = ['Números', 'Álgebra', 'Geometria', 'Grandezas e medidas', 'Probabilidade e estatística']
 
-export const habilidades = bncc.map((h) => ({ ...h, listas: listas[h.codigo] ?? [], rota: `/${h.ano}-ano/${h.codigo}` }))
+const fundamental = bncc.map((h) => ({ ...h, serie: `${h.ano}-ano` }))
+// o Ensino Médio repete as mesmas habilidades (e os mesmos PDFs) nos três anos
+const doMedio = [1, 2, 3].flatMap((ano) => medio.map((h) => ({ ...h, ano, objetos: [], serie: `${ano}-ano-medio` })))
 
-export const anos = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((ano) => {
-  const hs = habilidades.filter((h) => h.ano === ano)
+export const habilidades = [...fundamental, ...doMedio].map((h) => ({ ...h, listas: listas[h.codigo] ?? [], rota: `/${h.serie}/${h.codigo}` }))
+
+const criarAno = (ano, id, nome, unidades) => {
+  const hs = habilidades.filter((h) => h.serie === id)
   return {
+    id,
     ano,
-    rota: `/${ano}-ano`,
+    nome,
+    rota: `/${id}`,
     habilidades: hs,
     comListas: hs.filter((h) => h.listas.length).length,
-    unidades: ORDEM.map((u) => ({ nome: u, habilidades: hs.filter((h) => h.unidade === u) })).filter((u) => u.habilidades.length),
+    unidades: unidades.map((u) => ({ nome: u, habilidades: hs.filter((h) => h.unidade === u) })).filter((u) => u.habilidades.length),
   }
-})
+}
+
+const COMPETENCIAS = [...new Set(medio.map((h) => h.unidade))]
+export const etapas = [
+  { nome: 'Ensino Fundamental', anos: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((a) => criarAno(a, `${a}-ano`, `${a}º ano`, ORDEM)) },
+  { nome: 'Ensino Médio', anos: [1, 2, 3].map((a) => criarAno(a, `${a}-ano-medio`, `${a}º ano do Ensino Médio`, COMPETENCIAS)) },
+]
+export const anos = etapas.flatMap((e) => e.anos)
 
 export const porCodigo = (c) => habilidades.find((h) => h.codigo === c?.toUpperCase())
+export const porRota = (serie, codigo) => habilidades.find((h) => h.serie === serie && h.codigo === codigo?.toUpperCase())
 export const pdf = (codigo, lista, gabarito) => `${import.meta.env.BASE_URL}pdfs/${codigo}/${codigo}-lista-${lista}${gabarito ? '-gabarito' : ''}.pdf`
 
 const limpo = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
-const indice = habilidades.map((h) => [limpo([h.codigo, h.titulo, h.texto, ...h.objetos].join(' ')), h])
+// na busca, cada habilidade do Ensino Médio aparece uma vez só (e abre no 1º ano)
+const indice = habilidades.filter((h) => porCodigo(h.codigo) === h).map((h) => [limpo([h.codigo, h.titulo, h.texto, ...h.objetos].join(' ')), h])
 export const buscar = (q) => {
   const ps = limpo(q).split(/\s+/).filter(Boolean)
   if (!ps.length) return []
