@@ -46,7 +46,7 @@ export default function Habilidade() {
                     <li key={l.lista}>
                       <a className="lista" href={pdf(h.codigo, l.lista)} download>
                         <b>Baixar lista {l.lista}</b>
-                        <span>PDF, {l.questoes} questões, {l.paginas} páginas</span>
+                        <span>PDF, {l.questoes} questões, {l.paginas} {l.paginas > 1 ? 'páginas' : 'página'}</span>
                       </a>
                       <a href={pdf(h.codigo, l.lista)} target="_blank" rel="noreferrer" aria-label={`Abrir lista ${l.lista}`}>Abrir</a>
                       <a href={pdf(h.codigo, l.lista, true)} download aria-label={`Baixar gabarito da lista ${l.lista}`}>Gabarito</a>
@@ -58,7 +58,7 @@ export default function Habilidade() {
             <p className="nota">Imprima em folha A4, com tamanho real (100%), para que as medidas das figuras fiquem certas.</p>
           </>
         ) : (
-          <p className="vazio">As listas deste assunto ainda estão em preparação. Enquanto isso, você pode treinar com as <Link to="/6-ano">listas do 6º ano</Link>.</p>
+          <p className="vazio">As listas deste assunto ainda estão em preparação. Enquanto isso, veja os <Link to={`/${h.ano}-ano`}>outros assuntos do {h.ano}º ano</Link>.</p>
         )}
       </section>
 

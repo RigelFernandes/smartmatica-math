@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom'
 import { anos, porCodigo } from '../dados.js'
 import useTitulo from '../componentes/useTitulo.js'
 
-const SUGESTOES = ['EF06MA16', 'EF06MA10', 'EF06MA13', 'EF06MA25']
+const SUGESTOES = ['EF01MA06', 'EF04MA09', 'EF06MA16', 'EF08MA08']
 
 export default function Inicio() {
   useTitulo('Matemática por ano escolar')
@@ -23,10 +23,10 @@ export default function Inicio() {
         </ol>
       </section>
       <section className="bloco">
-        <h2>Para começar pelo 6º ano</h2>
+        <h2>Alguns assuntos para começar</h2>
         <ul className="sugestoes">
           {SUGESTOES.map(porCodigo).map((h) => (
-            <li key={h.codigo}><Link to={h.rota}><b>{h.titulo}</b><span>{h.codigo}, {h.listas.length} listas</span></Link></li>
+            <li key={h.codigo}><Link to={h.rota}><b>{h.titulo}</b><span>{h.ano}º ano, {h.listas.length} listas</span></Link></li>
           ))}
         </ul>
       </section>

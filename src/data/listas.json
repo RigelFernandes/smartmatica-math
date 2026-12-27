@@ -1,4 +1,4792 @@
 {
+ "EF01MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF01MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF01MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  }
+ ],
+ "EF01MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "EF02MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF02MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "EF02MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF02MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  }
+ ],
+ "EF02MA23": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 3
+  }
+ ],
+ "EF03MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA23": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA24": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF03MA25": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF03MA26": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  }
+ ],
+ "EF03MA27": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF03MA28": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 3
+  }
+ ],
+ "EF04MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF04MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF04MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF04MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF04MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF04MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF04MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF04MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF04MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF04MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF04MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF04MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF04MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF04MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF04MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF04MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF04MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF04MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF04MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF04MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF04MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF04MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF04MA23": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF04MA24": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  }
+ ],
+ "EF04MA25": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF04MA26": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF04MA27": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  }
+ ],
+ "EF04MA28": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "EF05MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF05MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF05MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF05MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF05MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF05MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF05MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF05MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF05MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF05MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF05MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF05MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF05MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF05MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF05MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF05MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF05MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF05MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF05MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF05MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF05MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF05MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF05MA23": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF05MA24": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF05MA25": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 3
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
  "EF06MA01": [
   {
    "lista": 1,
@@ -1289,6 +6077,3312 @@
    "nivel": "Desafio",
    "questoes": 5,
    "paginas": 2
+  }
+ ],
+ "EF07MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF07MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF07MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF07MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF07MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF07MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF07MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF07MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF07MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF07MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF07MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF07MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF07MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF07MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF07MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF07MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF07MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF07MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF07MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF07MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF07MA23": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA24": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA25": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "EF07MA26": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "EF07MA27": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA28": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "EF07MA29": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF07MA30": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF07MA31": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA32": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA33": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA34": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF07MA35": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF07MA36": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF07MA37": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF08MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF08MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF08MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF08MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF08MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF08MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF08MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF08MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF08MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF08MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF08MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF08MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF08MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF08MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF08MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "EF08MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "EF08MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF08MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF08MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF08MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF08MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF08MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF08MA23": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF08MA24": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "EF08MA25": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF08MA26": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF08MA27": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "EF09MA01": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "EF09MA02": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF09MA03": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF09MA04": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF09MA05": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF09MA06": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF09MA07": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF09MA08": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 1
+  }
+ ],
+ "EF09MA09": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF09MA10": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF09MA11": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF09MA12": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF09MA13": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF09MA14": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF09MA15": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "EF09MA16": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "EF09MA17": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF09MA18": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF09MA19": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 7,
+   "paginas": 2
+  }
+ ],
+ "EF09MA20": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "EF09MA21": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "EF09MA22": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "EF09MA23": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
   }
  ]
 }
