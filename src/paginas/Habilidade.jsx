@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { anos, pdf, porRota } from '../dados.js'
+import { anos, pdf, pdfPism, porRota } from '../dados.js'
 import useTitulo from '../componentes/useTitulo.js'
 import NaoEncontrada from './NaoEncontrada.jsx'
 
@@ -50,12 +50,12 @@ export default function Habilidade() {
                 <li key={l.lista}>
                   {h.listas.length ? (
                     <>
-                      <a className="lista" href={pdf(h.codigo, l.lista)} download>
+                      <a className="lista" href={pdf(h, l.lista)} download>
                         <b>Baixar lista {l.lista}</b>
                         <span>PDF, {l.questoes} questões, {l.paginas} {l.paginas > 1 ? 'páginas' : 'página'}</span>
                       </a>
-                      <a href={pdf(h.codigo, l.lista)} target="_blank" rel="noreferrer" aria-label={`Abrir lista ${l.lista}`}>Abrir</a>
-                      <a href={pdf(h.codigo, l.lista, true)} download aria-label={`Baixar gabarito da lista ${l.lista}`}>Gabarito</a>
+                      <a href={pdf(h, l.lista)} target="_blank" rel="noreferrer" aria-label={`Abrir lista ${l.lista}`}>Abrir</a>
+                      <a href={pdf(h, l.lista, true)} download aria-label={`Baixar gabarito da lista ${l.lista}`}>Gabarito</a>
                     </>
                   ) : (
                     <p className="prevista"><b>Lista {l.lista}</b> <span>em preparação</span></p>
@@ -65,6 +65,21 @@ export default function Habilidade() {
             </ul>
           </div>
         ))}
+        {h.pism && (
+          <div className="nivel pism">
+            <div><h3>PISM</h3><p>Questões no padrão do PISM para essa habilidade</p></div>
+            <ul>
+              <li>
+                <a className="lista" href={pdfPism(h)} download>
+                  <b>Baixar questões do PISM</b>
+                  <span>PDF, {h.pism.criadas} questões novas{h.pism.antigas > 0 && ` e ${h.pism.antigas} ${h.pism.antigas > 1 ? 'antigas' : 'antiga'}`}, {h.pism.paginas} {h.pism.paginas > 1 ? 'páginas' : 'página'}</span>
+                </a>
+                <a href={pdfPism(h)} target="_blank" rel="noreferrer" aria-label="Abrir questões do PISM">Abrir</a>
+                <a href={pdfPism(h, true)} download aria-label="Baixar gabarito das questões do PISM">Gabarito</a>
+              </li>
+            </ul>
+          </div>
+        )}
         {h.listas.length > 0 && <p className="nota">Imprima em folha A4, com tamanho real (100%), para que as medidas das figuras fiquem certas.</p>}
       </section>
 

@@ -1,4 +1,1638 @@
 {
+ "1-ano-medio/EM13MAT101": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT102": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT103": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT104": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT105": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT106": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT201": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT202": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT203": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT301": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT302": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT303": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT304": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT305": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT306": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT307": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT308": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT309": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT310": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT311": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT312": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT313": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT314": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT315": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT316": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT401": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT402": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT403": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT404": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT405": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT406": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT407": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT501": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT502": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  }
+ ],
+ "1-ano-medio/EM13MAT503": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT504": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT505": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT506": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 2
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT507": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT508": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 6,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT509": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT510": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 4,
+   "paginas": 1
+  }
+ ],
+ "1-ano-medio/EM13MAT511": [
+  {
+   "lista": 1,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 2,
+   "nivel": "Aquecimento",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 3,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 4,
+   "nivel": "Prática",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 5,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  },
+  {
+   "lista": 6,
+   "nivel": "Desafio",
+   "questoes": 5,
+   "paginas": 1
+  }
+ ],
  "EF01MA01": [
   {
    "lista": 1,

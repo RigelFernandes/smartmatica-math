@@ -15,6 +15,7 @@ npm run dev               # http://localhost:5174 (a página principal usa a 517
 npm run build             # gera dist/ e uma página HTML por rota
 npm run preview           # abre a versão final
 npm run pdfs EF07MA08     # gera os PDFs só das habilidades citadas (aceita várias)
+npm run pdfs EM13MAT302   # Ensino Médio: gera as listas e o PDF do PISM
 npm run pdfs              # gera TODOS os PDFs: evite, muda milhares de arquivos
 ```
 
@@ -38,6 +39,10 @@ node --input-type=module -e "import { montar } from './scripts/gerar-pdfs.mjs'; 
 | `scripts/gerar-pdfs.mjs` | Monta as listas em HTML e imprime em PDF pelo Chrome |
 | `scripts/exercicios/ano1.mjs` a `ano5.mjs`, `ano7.mjs` a `ano9.mjs` | Questões desses anos |
 | `scripts/exercicios/numeros.mjs`, `algebra-geometria.mjs`, `medidas-estatistica.mjs` | Questões do 6º ano |
+| `scripts/exercicios/medio1.mjs` e `medio1b.mjs` | Questões do 1º ano do Ensino Médio (101 a 316 e 401 a 511) |
+| `scripts/pism/modulo1.mjs` | Questões no padrão do PISM criadas para cada habilidade e a lista de questões antigas que a treinam |
+| `scripts/pism/antigas.mjs` e `antigas/` | Gabarito, resolução e imagem das questões antigas do PISM |
+| `src/data/pism.json` | PDFs do PISM que aparecem no site. Escrito pelo gerador |
 | `scripts/exercicios/base.mjs` e `comum.mjs` | Funções e figuras compartilhadas |
 | `scripts/paginas-estaticas.mjs` | Páginas estáticas, `404.html` e `sitemap.xml` |
 
@@ -70,6 +75,14 @@ Funções mais usadas:
 - Figuras: `malha`, `reta`, `barra`, `roda`, `plano4`, `colunas`, `linhas`, `setores`, `relogio`, `dinheiro`, `bloco`, `planif`, `paralelas`, `trig`, `mapa`, `fluxo`.
 
 Antes de criar uma função ou figura, procure em `base.mjs` e `comum.mjs`. Mudanças nesses dois arquivos afetam vários anos: confira as habilidades que usam a função e gere de novo os PDFs delas.
+
+## Ensino Médio e PISM
+
+- As mesmas habilidades (EM13MAT...) aparecem nos três anos, mas cada ano tem os seus PDFs. A chave em `listas.json` e `pism.json` leva o ano: `1-ano-medio/EM13MAT302`, com arquivos em `public/pdfs/1-ano-medio/EM13MAT302/`.
+- Só o 1º ano tem listas. O nível é o do módulo 1 do PISM (UFJF). Para o 2º ano, crie os geradores e a chave `2-ano-medio` em `gerar-pdfs.mjs`, com o módulo 2.
+- Em `modulo1.mjs`, cada habilidade tem `a` (ids das questões antigas), `o` (objetivas: enunciado, certa, 4 erradas, resolução) e `d` (discursivas: enunciado, itens, respostas). As alternativas são ordenadas ou misturadas pelo gerador: não escreva letras.
+- Id de questão antiga: `2023-o12` é a objetiva 12 de 2023; `2023-d1`, a discursiva 1. No PDF ela sai como imagem da prova, com o selo “QUESTÃO ANTIGA DO PISM”. Nunca marque como antiga uma questão criada.
+- Para incluir uma prova nova: recorte a questão em PNG (200 dpi) em `antigas/`, registre o gabarito oficial em `antigas.mjs` e cite o id nas habilidades que ela treina.
 
 ## Ao criar ou mudar questões
 

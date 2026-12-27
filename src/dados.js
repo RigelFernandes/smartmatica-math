@@ -1,15 +1,18 @@
 import bncc from './data/bncc.json'
 import medio from './data/bncc-medio.json'
 import listas from './data/listas.json'
+import pism from './data/pism.json'
 
 export const HOME = import.meta.env.VITE_HOME_URL ?? 'https://smartmatica.com'
 export const ORDEM = ['Números', 'Álgebra', 'Geometria', 'Grandezas e medidas', 'Probabilidade e estatística']
 
 const fundamental = bncc.map((h) => ({ ...h, serie: `${h.ano}-ano` }))
-// o Ensino Médio repete as mesmas habilidades (e os mesmos PDFs) nos três anos
+// o Ensino Médio repete as mesmas habilidades nos três anos, mas cada ano tem os seus PDFs
 const doMedio = [1, 2, 3].flatMap((ano) => medio.map((h) => ({ ...h, ano, objetos: [], serie: `${ano}-ano-medio` })))
 
-export const habilidades = [...fundamental, ...doMedio].map((h) => ({ ...h, listas: listas[h.codigo] ?? [], rota: `/${h.serie}/${h.codigo}` }))
+// chave dos PDFs: "EF06MA16" no Fundamental e "1-ano-medio/EM13MAT302" no Médio
+const chave = (h) => (h.codigo.startsWith('EM') ? `${h.serie}/${h.codigo}` : h.codigo)
+export const habilidades = [...fundamental, ...doMedio].map((h) => ({ ...h, chave: chave(h), listas: listas[chave(h)] ?? [], pism: pism[chave(h)] ?? null, rota: `/${h.serie}/${h.codigo}` }))
 
 const criarAno = (ano, id, nome, unidades) => {
   const hs = habilidades.filter((h) => h.serie === id)
@@ -33,7 +36,9 @@ export const anos = etapas.flatMap((e) => e.anos)
 
 export const porCodigo = (c) => habilidades.find((h) => h.codigo === c?.toUpperCase())
 export const porRota = (serie, codigo) => habilidades.find((h) => h.serie === serie && h.codigo === codigo?.toUpperCase())
-export const pdf = (codigo, lista, gabarito) => `${import.meta.env.BASE_URL}pdfs/${codigo}/${codigo}-lista-${lista}${gabarito ? '-gabarito' : ''}.pdf`
+const arquivo = (h, nome, gabarito) => `${import.meta.env.BASE_URL}pdfs/${h.chave}/${h.codigo}-${nome}${gabarito ? '-gabarito' : ''}.pdf`
+export const pdf = (h, lista, gabarito) => arquivo(h, `lista-${lista}`, gabarito)
+export const pdfPism = (h, gabarito) => arquivo(h, 'pism', gabarito)
 
 const limpo = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 // na busca, cada habilidade do Ensino Médio aparece uma vez só (e abre no 1º ano)
