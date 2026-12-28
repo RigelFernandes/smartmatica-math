@@ -2,6 +2,7 @@ import bncc from './data/bncc.json'
 import medio from './data/bncc-medio.json'
 import listas from './data/listas.json'
 import pism from './data/pism.json'
+import enem from './data/enem.json'
 
 export const HOME = import.meta.env.VITE_HOME_URL ?? 'https://smartmatica.com'
 export const ORDEM = ['Números', 'Álgebra', 'Geometria', 'Grandezas e medidas', 'Probabilidade e estatística']
@@ -12,7 +13,7 @@ const doMedio = [1, 2, 3].flatMap((ano) => medio.map((h) => ({ ...h, ano, objeto
 
 // chave dos PDFs: "EF06MA16" no Fundamental e "1-ano-medio/EM13MAT302" no Médio
 const chave = (h) => (h.codigo.startsWith('EM') ? `${h.serie}/${h.codigo}` : h.codigo)
-export const habilidades = [...fundamental, ...doMedio].map((h) => ({ ...h, chave: chave(h), listas: listas[chave(h)] ?? [], pism: pism[chave(h)] ?? null, rota: `/${h.serie}/${h.codigo}` }))
+export const habilidades = [...fundamental, ...doMedio].map((h) => ({ ...h, chave: chave(h), listas: listas[chave(h)] ?? [], pism: pism[chave(h)] ?? null, enem: enem[chave(h)] ?? null, rota: `/${h.serie}/${h.codigo}` }))
 
 const criarAno = (ano, id, nome, unidades) => {
   const hs = habilidades.filter((h) => h.serie === id)
@@ -38,7 +39,8 @@ export const porCodigo = (c) => habilidades.find((h) => h.codigo === c?.toUpperC
 export const porRota = (serie, codigo) => habilidades.find((h) => h.serie === serie && h.codigo === codigo?.toUpperCase())
 const arquivo = (h, nome, gabarito) => `${import.meta.env.BASE_URL}pdfs/${h.chave}/${h.codigo}-${nome}${gabarito ? '-gabarito' : ''}.pdf`
 export const pdf = (h, lista, gabarito) => arquivo(h, `lista-${lista}`, gabarito)
-export const pdfPism = (h, gabarito) => arquivo(h, 'pism', gabarito)
+/** prova: 'pism' ou 'enem' */
+export const pdfProva = (h, prova, gabarito) => arquivo(h, prova, gabarito)
 
 const limpo = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
 // na busca, cada habilidade do Ensino Médio aparece uma vez só (e abre no 1º ano)

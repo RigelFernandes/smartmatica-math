@@ -3,7 +3,7 @@
 Site de listas de exercícios em PDF para o Ensino Fundamental e o Ensino Médio, organizado por ano escolar e por habilidade da BNCC. A criança escolhe o assunto, baixa a lista, imprime e confere no gabarito.
 
 - 247 habilidades (1º ao 9º ano), cada uma com 6 listas e 6 gabaritos: listas 1 e 2 Aquecimento, 3 e 4 Prática, 5 e 6 Desafio.
-- Ensino Médio: as mesmas 43 habilidades (EM13MAT101 a EM13MAT511) se repetem nos três anos, em `/1-ano-medio` a `/3-ano-medio`. As páginas estão prontas, mas ainda não há gerador nem PDFs. Cada PDF, identificado pelo código, serve aos três anos.
+- Ensino Médio: as mesmas 43 habilidades (EM13MAT101 a EM13MAT511) se repetem nos três anos, em `/1-ano-medio` a `/3-ano-medio`. Só o 1º ano tem listas, PDF do PISM e PDF do ENEM; o 2º e o 3º estão em preparação.
 - Responda e escreva em português do Brasil. Textos do site e das questões usam linguagem simples, para crianças.
 - A página principal (smartmatica.com) é outro repositório, na pasta `../home`. O texto dos cursos fica em `../home/src/cursos.js`.
 
@@ -15,7 +15,8 @@ npm run dev               # http://localhost:5174 (a página principal usa a 517
 npm run build             # gera dist/ e uma página HTML por rota
 npm run preview           # abre a versão final
 npm run pdfs EF07MA08     # gera os PDFs só das habilidades citadas (aceita várias)
-npm run pdfs EM13MAT302   # Ensino Médio: gera as listas e o PDF do PISM
+npm run pdfs EM13MAT302   # Ensino Médio: gera as listas, o PDF do PISM e o do ENEM
+npm run pdfs EM13MAT302 -- --so=enem   # só o PDF do ENEM (ou --so=pism, --so=listas)
 npm run pdfs              # gera TODOS os PDFs: evite, muda milhares de arquivos
 ```
 
@@ -42,7 +43,10 @@ node --input-type=module -e "import { montar } from './scripts/gerar-pdfs.mjs'; 
 | `scripts/exercicios/medio1.mjs` e `medio1b.mjs` | Questões do 1º ano do Ensino Médio (101 a 316 e 401 a 511) |
 | `scripts/pism/modulo1.mjs` | Questões no padrão do PISM criadas para cada habilidade e a lista de questões antigas que a treinam |
 | `scripts/pism/antigas.mjs` e `antigas/` | Gabarito, resolução e imagem das questões antigas do PISM |
-| `src/data/pism.json` | PDFs do PISM que aparecem no site. Escrito pelo gerador |
+| `scripts/enem/medio1.mjs` e `medio1b.mjs` | Questões no padrão do ENEM criadas para cada habilidade (101 a 316 e 401 a 511) |
+| `scripts/enem/habilidades.mjs` | Questões antigas do ENEM que treinam cada habilidade |
+| `scripts/enem/antigas.mjs` e `antigas/` | Gabarito, resolução e imagem das questões antigas do ENEM |
+| `src/data/pism.json` e `enem.json` | PDFs do PISM e do ENEM que aparecem no site. Escritos pelo gerador |
 | `scripts/exercicios/base.mjs` e `comum.mjs` | Funções e figuras compartilhadas |
 | `scripts/paginas-estaticas.mjs` | Páginas estáticas, `404.html` e `sitemap.xml` |
 
@@ -76,13 +80,19 @@ Funções mais usadas:
 
 Antes de criar uma função ou figura, procure em `base.mjs` e `comum.mjs`. Mudanças nesses dois arquivos afetam vários anos: confira as habilidades que usam a função e gere de novo os PDFs delas.
 
-## Ensino Médio e PISM
+## Ensino Médio, PISM e ENEM
 
 - As mesmas habilidades (EM13MAT...) aparecem nos três anos, mas cada ano tem os seus PDFs. A chave em `listas.json` e `pism.json` leva o ano: `1-ano-medio/EM13MAT302`, com arquivos em `public/pdfs/1-ano-medio/EM13MAT302/`.
 - Só o 1º ano tem listas. O nível é o do módulo 1 do PISM (UFJF). Para o 2º ano, crie os geradores e a chave `2-ano-medio` em `gerar-pdfs.mjs`, com o módulo 2.
 - Em `modulo1.mjs`, cada habilidade tem `a` (ids das questões antigas), `o` (objetivas: enunciado, certa, 4 erradas, resolução) e `d` (discursivas: enunciado, itens, respostas). As alternativas são ordenadas ou misturadas pelo gerador: não escreva letras.
 - Id de questão antiga: `2023-o12` é a objetiva 12 de 2023; `2023-d1`, a discursiva 1. No PDF ela sai como imagem da prova, com o selo “QUESTÃO ANTIGA DO PISM”. Nunca marque como antiga uma questão criada.
 - Para incluir uma prova nova: recorte a questão em PNG (200 dpi) em `antigas/`, registre o gabarito oficial em `antigas.mjs` e cite o id nas habilidades que ela treina.
+
+ENEM:
+
+- Em `scripts/enem/medio1.mjs` e `medio1b.mjs`, cada questão é `[enunciado, certa, [4 erradas], resolução]`. São sempre objetivas, com uma situação antes da pergunta. Não escreva letras: o gerador ordena ou mistura as alternativas.
+- Id de questão antiga: `2023-137` é a questão 137 do caderno 5 (amarelo) do 2º dia de 2023. No PDF ela sai como imagem da prova, com o selo “QUESTÃO ANTIGA DO ENEM”. Nunca marque como antiga uma questão criada, e não use questões anuladas.
+- Para incluir uma prova nova: recorte cada questão em PNG (200 dpi, colorido quando a cor importa) em `antigas/`, registre o gabarito oficial e a resolução em `antigas.mjs` e cite o id em `habilidades.mjs`. Imagens com mais de 900 px de largura ocupam a página toda; as outras saem em duas colunas.
 
 ## Ao criar ou mudar questões
 

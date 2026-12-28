@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { anos, pdf, pdfPism, porRota } from '../dados.js'
+import { anos, pdf, pdfProva, porRota } from '../dados.js'
 import useTitulo from '../componentes/useTitulo.js'
 import NaoEncontrada from './NaoEncontrada.jsx'
 
@@ -11,6 +11,28 @@ const NIVEIS = {
 
 // as seis listas de cada habilidade, mostradas enquanto os PDFs não ficam prontos
 const PREVISTAS = Object.keys(NIVEIS).flatMap((nivel, i) => [{ lista: 2 * i + 1, nivel }, { lista: 2 * i + 2, nivel }])
+
+const PROVAS = [['pism', 'PISM'], ['enem', 'ENEM']]
+
+// questões no padrão de uma prova: as criadas e as antigas ficam no mesmo PDF
+function Prova({ h, id, nome }) {
+  const { criadas, antigas, paginas } = h[id]
+  return (
+    <div className="nivel">
+      <div><h3>{nome}</h3><p>Questões no padrão do {nome} para essa habilidade</p></div>
+      <ul>
+        <li>
+          <a className="lista" href={pdfProva(h, id)} download>
+            <b>Baixar questões do {nome}</b>
+            <span>PDF, {criadas} questões novas{antigas > 0 && ` e ${antigas} ${antigas > 1 ? 'antigas' : 'antiga'}`}, {paginas} {paginas > 1 ? 'páginas' : 'página'}</span>
+          </a>
+          <a href={pdfProva(h, id)} target="_blank" rel="noreferrer" aria-label={`Abrir questões do ${nome}`}>Abrir</a>
+          <a href={pdfProva(h, id, true)} download aria-label={`Baixar gabarito das questões do ${nome}`}>Gabarito</a>
+        </li>
+      </ul>
+    </div>
+  )
+}
 
 export default function Habilidade() {
   const { ano, codigo } = useParams()
@@ -65,21 +87,7 @@ export default function Habilidade() {
             </ul>
           </div>
         ))}
-        {h.pism && (
-          <div className="nivel pism">
-            <div><h3>PISM</h3><p>Questões no padrão do PISM para essa habilidade</p></div>
-            <ul>
-              <li>
-                <a className="lista" href={pdfPism(h)} download>
-                  <b>Baixar questões do PISM</b>
-                  <span>PDF, {h.pism.criadas} questões novas{h.pism.antigas > 0 && ` e ${h.pism.antigas} ${h.pism.antigas > 1 ? 'antigas' : 'antiga'}`}, {h.pism.paginas} {h.pism.paginas > 1 ? 'páginas' : 'página'}</span>
-                </a>
-                <a href={pdfPism(h)} target="_blank" rel="noreferrer" aria-label="Abrir questões do PISM">Abrir</a>
-                <a href={pdfPism(h, true)} download aria-label="Baixar gabarito das questões do PISM">Gabarito</a>
-              </li>
-            </ul>
-          </div>
-        )}
+        {PROVAS.filter(([id]) => h[id]).map(([id, nome]) => <Prova key={id} h={h} id={id} nome={nome} />)}
         {h.listas.length > 0 && <p className="nota">Imprima em folha A4, com tamanho real (100%), para que as medidas das figuras fiquem certas.</p>}
       </section>
 

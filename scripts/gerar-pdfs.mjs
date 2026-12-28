@@ -1,7 +1,8 @@
 // Gera as listas de exercícios e os gabaritos em PDF.
 //   npm run pdfs              todas as habilidades com gerador
 //   npm run pdfs EF06MA16     só as habilidades citadas
-//   npm run pdfs EM13MAT302   listas e PDF do PISM (1º ano do Ensino Médio)
+//   npm run pdfs EM13MAT302   listas, PDF do PISM e PDF do ENEM (1º ano do Ensino Médio)
+//   npm run pdfs EM13MAT302 -- --so=enem   só o PDF do ENEM (ou --so=pism, --so=listas)
 // Precisa do Google Chrome instalado (ou CHROME=/caminho/do/chrome).
 import { mkdir, writeFile, readFile } from 'node:fs/promises'
 import { createRequire } from 'node:module'
@@ -23,11 +24,16 @@ import medio1a from './exercicios/medio1.mjs'
 import medio1b from './exercicios/medio1b.mjs'
 import pism1 from './pism/modulo1.mjs'
 import antigas from './pism/antigas.mjs'
+import enem1a from './enem/medio1.mjs'
+import enem1b from './enem/medio1b.mjs'
+import antigasEnem from './enem/antigas.mjs'
+import habEnem from './enem/habilidades.mjs'
 
 // no Ensino Médio a chave tem o ano: a mesma habilidade pode ter listas diferentes em cada um
 export const MEDIO1 = '1-ano-medio'
 const doMedio = (serie, o) => Object.fromEntries(Object.entries(o).map(([k, g]) => [`${serie}/EM13MAT${k}`, g]))
 export const PISM = doMedio(MEDIO1, pism1)
+export const ENEM = doMedio(MEDIO1, { ...enem1a, ...enem1b })
 export const GERADORES = { ...ano1, ...ano2, ...ano3, ...ano4, ...ano5, ...ano7, ...ano8, ...ano9, ...numeros, ...algebraGeometria, ...medidasEstatistica, ...doMedio(MEDIO1, { ...medio1a, ...medio1b }) }
 export const NIVEIS = ['Aquecimento', 'Prática', 'Desafio']
 const LISTAS = 6 // duas por nível
@@ -92,16 +98,25 @@ ol.qs>li:last-child>div:last-child:not(.antiga){max-height:22mm}ol.alt{list-styl
 h2{font:700 14pt/1.2 Gab;color:#3a1248;margin:7mm 0 4mm;break-after:avoid}.antiga{display:inline-block;border:.5mm solid #1c1c1c;padding:1mm 3mm;font-weight:700;font-size:10pt;margin:0 0 2.5mm}.antiga+img{display:block}.fonte{font-size:9.5pt;margin:-2mm 0 4mm;break-after:avoid}
 .gab ol.qs>li{margin-bottom:4mm;min-height:7mm;font-size:11.5pt}.gab .r{margin-right:4mm}.gab .fig{margin:2mm 0}`
 
+/** questão objetiva = [enunciado, certa, 4 erradas, resolução]: ordena ou mistura as alternativas */
+function objetiva(r, [q, certa, erradas, res], selo = '', e = 10) {
+  const alt = r.mistura([certa, ...erradas]), n = alt.map(valor)
+  if (n.every((v) => v !== null)) alt.sort((x, y) => valor(x) - valor(y))
+  return { q: `${selo}${q}<ol class="alt">${alt.map((x) => `<li><span>${x}</span></li>`).join('')}</ol>`, a: `<b>${'ABCDE'[alt.indexOf(certa)]}.</b> ${res}`, e }
+}
+
+/** Prova no padrão do ENEM: objetivas criadas e, depois, as questões antigas */
+export function montarEnem(chave) {
+  const r = sorteio(`${chave}-enem`)
+  return { criadas: ENEM[chave].map((q) => objetiva(r, q)), antigas: (habEnem[chave.slice(-3)] ?? []).map((id) => ({ id, ano: id.slice(0, 4), num: id.slice(5), gab: antigasEnem[id][0], res: antigasEnem[id][1] })) }
+}
+
 /** Prova no padrão do PISM: objetivas e discursivas criadas, depois as questões antigas */
 export function montarPism(chave) {
   const { o, d, a } = PISM[chave], r = sorteio(`${chave}-pism`)
   const criadas = [
-    ...o.map(([q, certa, erradas, res]) => {
-      const alt = r.mistura([certa, ...erradas]), n = alt.map(valor)
-      if (n.every((v) => v !== null)) alt.sort((x, y) => valor(x) - valor(y))
-      return { q: `<b>(Objetiva)</b> ${q}<ol class="alt">${alt.map((x) => `<li>${x}</li>`).join('')}</ol>`, a: `<b>${'ABCDE'[alt.indexOf(certa)]}.</b> ${res}`, e: 10 }
-    }),
-    ...d.map(([q, itens, res]) => ({ q: `<b>(Discursiva)</b> ${q}<ol class="alt">${itens.map((x) => `<li>${x}</li>`).join('')}</ol>`, a: res.map((x, i) => `<b>${'ABCD'[i]})</b> ${x}`).join('<br>'), e: 60 })),
+    ...o.map((q) => objetiva(r, q, '<b>(Objetiva)</b> ')),
+    ...d.map(([q, itens, res]) => ({ q: `<b>(Discursiva)</b> ${q}<ol class="alt">${itens.map((x) => `<li><span>${x}</span></li>`).join('')}</ol>`, a: res.map((x, i) => `<b>${'ABCD'[i]})</b> ${x}`).join('<br>'), e: 60 })),
   ]
   return { criadas, antigas: [...a].sort((x, y) => (x[5] === y[5] ? x.localeCompare(y) : x[5] === 'o' ? -1 : 1)).map((id) => ({ id, ano: id.slice(0, 4), tipo: id[5] === 'o' ? 'objetiva' : 'discursiva', num: id.slice(6), gab: antigas[id][0], res: antigas[id][1] })) }
 }
@@ -134,16 +149,47 @@ const paginaPism = async (css, h, { criadas, antigas: velhas }, gab) => {
 ${velhas.length ? `<h2>Questões antigas do PISM</h2><p class="fonte">Fonte: UFJF, provas do PISM, módulo 1, 1º dia.${gab ? ' As resoluções são da SmartMatICA.' : ''}</p><ol class="qs" style="counter-reset:q ${criadas.length}">${itensV.join('')}</ol>` : ''}</body></html>`
 }
 
+// largura em pixels a partir da qual a imagem ocupa a página toda (as outras vão em duas colunas, como na prova)
+const LARGA = 900
+const paginaEnem = async (css, h, { criadas, antigas: velhas }, gab) => {
+  const imagens = []
+  for (const v of gab ? [] : velhas) {
+    const b = await readFile(new URL(`./enem/antigas/${v.id}.png`, import.meta.url)), [w, a] = [b.readUInt32BE(16), b.readUInt32BE(20)], larga = w > LARGA
+    const mm = Math.min(larga ? 172 : 84, ((larga ? 215 : 222) * w) / a)
+    imagens.push({ larga, alt: (mm * a) / w + 21, html: `<div class="velha"><div class="antiga">QUESTÃO ANTIGA DO ENEM: ${v.ano}, nº ${v.num}</div><img src="data:image/png;base64,${b.toString('base64')}" alt="ENEM ${v.ano}, questão ${v.num}" style="width:${mm.toFixed(1)}mm"></div>` })
+  }
+  // encaixa as imagens nas páginas, na ordem das provas: as largas em cima e as outras em duas colunas
+  const folhas = []
+  while (imagens.length) {
+    let livre = folhas.length ? 262 : 236
+    const topo = [], cols = [[], []], tira = (cabe) => { const i = imagens.findIndex(cabe); return i < 0 ? null : imagens.splice(i, 1)[0] }
+    if (imagens[0].larga) { const q = imagens.shift(); topo.push(q); livre -= q.alt }
+    for (const c of cols) for (let resto = livre, q; (q = tira((z) => !z.larga && z.alt <= resto)); resto -= q.alt) c.push(q)
+    if (!cols[0].length) for (let q; (q = tira((z) => z.larga && z.alt <= livre)); livre -= q.alt) topo.push(q)
+    const h = (l) => l.map((q) => q.html).join('')
+    folhas.push(h(topo) + (cols[0].length ? `<div class="duas"><div>${h(cols[0])}</div><div>${h(cols[1])}</div></div>` : ''))
+  }
+  return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${h.codigo} ${h.titulo}: ENEM${gab ? ' (gabarito)' : ''}</title><style>${css}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:8mm}.folha+.folha,.secao{break-before:page}.velha{margin:0 0 9mm}.res{margin:0 0 4mm;font-size:11.5pt;break-inside:avoid}.velha:last-child{margin-bottom:0}.velha img{display:block}.velha .antiga{font-size:9pt}</style></head><body class="a${h.ano} ${gab ? 'gab' : ''}">
+<header><div class="marca">SmartMatICA<small>math.smartmatica.com</small></div>${gab ? '<div class="dados">Para conferir depois de tentar</div>' : '<div class="dados"><span>Nome: <span class="lac" style="width:62mm"></span></span><span>Data: ____/____/______</span></div>'}</header>
+<h1>${gab ? 'Gabarito ENEM' : 'ENEM'}: ${h.titulo}</h1><p class="sub">${h.codigo}, ${h.nomeAno}. Questões no padrão do ENEM.</p>
+<h2>Questões criadas no padrão do ENEM</h2><ol class="qs">${criadas.map((q) => `<li>${gab ? q.a : q.q + `<div style="height:${q.e}mm"></div>`}</li>`).join('')}</ol>
+${velhas.length ? `<h2${gab ? '' : ' class="secao"'}>Questões antigas do ENEM</h2><p class="fonte">Fonte: Inep, provas do ENEM de 2020 a 2026, 2º dia, caderno 5 (amarelo). O número é o da questão nesse caderno.${gab ? ' As resoluções são da SmartMatICA.' : ''}</p>${gab ? velhas.map((v) => `<p class="res"><b>ENEM ${v.ano}, nº ${v.num}.</b> Gabarito oficial: <b>${v.gab}</b>. ${v.res}</p>`).join('') : folhas.map((f) => `<div class="folha">${f}</div>`).join('')}` : ''}</body></html>`
+}
+
 const opcoesPdf = (rodape) => ({ format: 'A4', printBackground: true, tagged: true, outline: false, displayHeaderFooter: true, headerTemplate: '<i></i>', footerTemplate: `<div style="font:8px DejaVu Sans;width:100%;padding:0 16mm;display:flex;justify-content:space-between;color:#444"><span>${rodape}</span><span>página <span class="pageNumber"></span> de <span class="totalPages"></span></span></div>`, margin: { top: '13mm', bottom: '16mm', left: '16mm', right: '16mm' } })
 
 if (process.argv[1] === new URL(import.meta.url).pathname || process.argv[1]?.endsWith('gerar-pdfs.mjs')) {
   const bncc = JSON.parse(await readFile(new URL('../src/data/bncc.json', import.meta.url)))
   const medio = JSON.parse(await readFile(new URL('../src/data/bncc-medio.json', import.meta.url)))
-  const pedidos = process.argv.slice(2), codigos = Object.keys(GERADORES).filter((c) => !pedidos.length || pedidos.includes(c) || pedidos.includes(c.split('/').pop()))
+  const so = process.argv.find((a) => a.startsWith('--so='))?.slice(5), faz = (x) => !so || so === x
+  const pedidos = process.argv.slice(2).filter((a) => !a.startsWith('--')), codigos = Object.keys(GERADORES).filter((c) => !pedidos.length || pedidos.includes(c) || pedidos.includes(c.split('/').pop()))
   const arqManifesto = new URL('../src/data/listas.json', import.meta.url)
   const manifesto = JSON.parse(await readFile(arqManifesto, 'utf8').catch(() => '{}'))
   const arqPism = new URL('../src/data/pism.json', import.meta.url)
   const provas = JSON.parse(await readFile(arqPism, 'utf8').catch(() => '{}'))
+  const arqEnem = new URL('../src/data/enem.json', import.meta.url)
+  const provasEnem = JSON.parse(await readFile(arqEnem, 'utf8').catch(() => '{}'))
   const nav = await puppeteer.launch({ ...(process.env.CHROME ? { executablePath: process.env.CHROME } : { channel: 'chrome' }), args: ['--no-sandbox'] })
   const css = await CSS(), pg = await nav.newPage()
   const contar = (pdf) => (Buffer.from(pdf).toString('latin1').match(/\/Type\s*\/Page\b/g) ?? []).length
@@ -152,31 +198,33 @@ if (process.argv[1] === new URL(import.meta.url).pathname || process.argv[1]?.en
     const h = chave === codigo ? bncc.find((x) => x.codigo === codigo) : { ...medio.find((x) => x.codigo === codigo), ano: 10, nomeAno: '1º ano do Ensino Médio' }
     const dir = new URL(`../public/pdfs/${chave}/`, import.meta.url)
     await mkdir(dir, { recursive: true })
-    // listas de 7 em diante são manuais e ficam preservadas
-    const manuais = (manifesto[chave] ?? []).filter((x) => x.lista > LISTAS)
-    manifesto[chave] = []
-    for (let lista = 1; lista <= LISTAS; lista++) {
-      const m = montar(chave, lista)
-      let paginas
-      const imprimir = async (gab, k) => {
-        const html = pagina(css, h, lista, m, gab, k)
-        if (/undefined|NaN|Infinity|\[object/.test(html.replace(css, ''))) throw new Error(`valor inválido em ${codigo} lista ${lista}`)
-        await pg.setContent(html, { waitUntil: 'load' })
-        await pg.evaluate(() => document.fonts.ready.then(() => 0))
-        const pdf = await pg.pdf(opcoesPdf(`${codigo}, lista ${lista}${gab ? ', gabarito' : ''}`))
-        return { pdf, n: contar(pdf) }
+    if (faz('listas')) {
+      // listas de 7 em diante são manuais e ficam preservadas
+      const manuais = (manifesto[chave] ?? []).filter((x) => x.lista > LISTAS)
+      manifesto[chave] = []
+      for (let lista = 1; lista <= LISTAS; lista++) {
+        const m = montar(chave, lista)
+        let paginas
+        const imprimir = async (gab, k) => {
+          const html = pagina(css, h, lista, m, gab, k)
+          if (/undefined|NaN|Infinity|\[object/.test(html.replace(css, ''))) throw new Error(`valor inválido em ${codigo} lista ${lista}`)
+          await pg.setContent(html, { waitUntil: 'load' })
+          await pg.evaluate(() => document.fonts.ready.then(() => 0))
+          const pdf = await pg.pdf(opcoesPdf(`${codigo}, lista ${lista}${gab ? ', gabarito' : ''}`))
+          return { pdf, n: contar(pdf) }
+        }
+        for (const gab of [false, true]) {
+          let x = await imprimir(gab, 1)
+          // se um espaço de resposta um pouco menor economizar uma folha, usa o menor
+          if (!gab && x.n > 1 && !codigo.startsWith('EF06')) for (const k of [0.8, 0.62]) { const y = await imprimir(gab, k); if (y.n < x.n) { x = y; break } }
+          await writeFile(new URL(`${codigo}-lista-${lista}${gab ? '-gabarito' : ''}.pdf`, dir), x.pdf)
+          if (!gab) paginas = x.n
+        }
+        manifesto[chave].push({ lista, nivel: NIVEIS[m.nivel - 1], questoes: m.qs.length, paginas })
       }
-      for (const gab of [false, true]) {
-        let x = await imprimir(gab, 1)
-        // se um espaço de resposta um pouco menor economizar uma folha, usa o menor
-        if (!gab && x.n > 1 && !codigo.startsWith('EF06')) for (const k of [0.8, 0.62]) { const y = await imprimir(gab, k); if (y.n < x.n) { x = y; break } }
-        await writeFile(new URL(`${codigo}-lista-${lista}${gab ? '-gabarito' : ''}.pdf`, dir), x.pdf)
-        if (!gab) paginas = x.n
-      }
-      manifesto[chave].push({ lista, nivel: NIVEIS[m.nivel - 1], questoes: m.qs.length, paginas })
+      manifesto[chave].push(...manuais)
     }
-    manifesto[chave].push(...manuais)
-    if (PISM[chave]) {
+    if (PISM[chave] && faz('pism')) {
       const prova = montarPism(chave)
       for (const gab of [false, true]) {
         const html = await paginaPism(css, h, prova, gab)
@@ -188,9 +236,22 @@ if (process.argv[1] === new URL(import.meta.url).pathname || process.argv[1]?.en
         if (!gab) provas[chave] = { criadas: prova.criadas.length, antigas: prova.antigas.length, paginas: contar(pdf) }
       }
     }
-    console.log(chave, manifesto[chave].map((x) => x.paginas + 'p').join(' '))
+    if (ENEM[chave] && faz('enem')) {
+      const prova = montarEnem(chave)
+      for (const gab of [false, true]) {
+        const html = await paginaEnem(css, h, prova, gab)
+        if (/undefined|NaN|Infinity|\[object/.test(html.replace(css, '').replace(/base64,[^"]*/g, ''))) throw new Error('valor inválido no ENEM de ' + chave)
+        await pg.setContent(html, { waitUntil: 'load' })
+        await pg.evaluate(() => document.fonts.ready.then(() => 0))
+        const pdf = await pg.pdf(opcoesPdf(`${codigo}, ENEM${gab ? ', gabarito' : ''}`))
+        await writeFile(new URL(`${codigo}-enem${gab ? '-gabarito' : ''}.pdf`, dir), pdf)
+        if (!gab) provasEnem[chave] = { criadas: prova.criadas.length, antigas: prova.antigas.length, paginas: contar(pdf) }
+      }
+    }
+    console.log(chave, (manifesto[chave] ?? []).map((x) => x.paginas + 'p').join(' '))
   }
   await nav.close()
   await writeFile(arqManifesto, JSON.stringify(Object.fromEntries(Object.entries(manifesto).sort()), null, 1))
   await writeFile(arqPism, JSON.stringify(Object.fromEntries(Object.entries(provas).sort()), null, 1))
+  await writeFile(arqEnem, JSON.stringify(Object.fromEntries(Object.entries(provasEnem).sort()), null, 1))
 }
