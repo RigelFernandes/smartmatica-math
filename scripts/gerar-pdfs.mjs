@@ -3,7 +3,7 @@
 //   npm run pdfs EF06MA16     só as habilidades citadas
 //   npm run pdfs EM13MAT302   Ensino Médio, nos três anos: listas e PDF do PISM (1º ano) e PDF do ENEM (todos)
 //   npm run pdfs 2-ano-medio/EM13MAT302   só um dos anos
-//   npm run pdfs EM13MAT302 -- --so=enem   só o PDF do ENEM (ou --so=pism, --so=listas)
+//   npm run pdfs EM13MAT302 -- --so=enem   só o PDF do ENEM (ou --so=pism, --so=listas); vale também para EF06MA16
 // Precisa do Google Chrome instalado (ou CHROME=/caminho/do/chrome).
 import { mkdir, writeFile, readFile } from 'node:fs/promises'
 import { createRequire } from 'node:module'
@@ -32,12 +32,16 @@ import enem3 from './enem/medio3.mjs'
 import dificuldade from './enem/dificuldade.mjs'
 import antigasEnem from './enem/antigas.mjs'
 import habEnem from './enem/habilidades.mjs'
+import fund1 from './enem/fund1.mjs'
+import fund2 from './enem/fund2.mjs'
+import fund3 from './enem/fund3.mjs'
+import habFund from './enem/fundamental.mjs'
 
 // no Ensino Médio a chave tem o ano: a mesma habilidade pode ter listas diferentes em cada um
 export const MEDIO1 = '1-ano-medio'
 const doMedio = (serie, o) => Object.fromEntries(Object.entries(o).map(([k, g]) => [`${serie}/EM13MAT${k}`, g]))
 export const PISM = doMedio(MEDIO1, pism1)
-export const ENEM = { ...doMedio(MEDIO1, { ...enem1a, ...enem1b }), ...doMedio('2-ano-medio', enem2), ...doMedio('3-ano-medio', enem3) }
+export const ENEM = { ...fund1, ...fund2, ...fund3, ...doMedio(MEDIO1, { ...enem1a, ...enem1b }), ...doMedio('2-ano-medio', enem2), ...doMedio('3-ano-medio', enem3) }
 export const GERADORES = { ...ano1, ...ano2, ...ano3, ...ano4, ...ano5, ...ano7, ...ano8, ...ano9, ...numeros, ...algebraGeometria, ...medidasEstatistica, ...doMedio(MEDIO1, { ...medio1a, ...medio1b }) }
 export const NIVEIS = ['Aquecimento', 'Prática', 'Desafio']
 const LISTAS = 6 // duas por nível
@@ -103,18 +107,24 @@ h2{font:700 14pt/1.2 Gab;color:#3a1248;margin:7mm 0 4mm;break-after:avoid}.antig
 .gab ol.qs>li{margin-bottom:4mm;min-height:7mm;font-size:11.5pt}.gab .r{margin-right:4mm}.gab .fig{margin:2mm 0}`
 
 /** questão objetiva = [enunciado, certa, 4 erradas, resolução]: ordena ou mistura as alternativas */
-function objetiva(r, [q, certa, erradas, res], selo = '', e = 10) {
+function objetiva(r, [q, certa, erradas, res], selo = '', e = 10, pontas = false) {
+  if (typeof erradas === 'string') erradas = erradas.split('|')
   const alt = r.mistura([certa, ...erradas]), n = alt.map(valor)
   if (n.every((v) => v !== null)) alt.sort((x, y) => valor(x) - valor(y))
+  // nas contas, a certa costuma ficar no meio; nas outras, vai mais vezes para A ou E, para equilibrar
+  else if (pontas && r.int(1, 10) < 8) { const i = alt.indexOf(certa), j = r.sim() ? 0 : 4; [alt[i], alt[j]] = [alt[j], alt[i]] }
   return { q: `${selo}${q}<ol class="alt">${alt.map((x) => `<li><span>${x}</span></li>`).join('')}</ol>`, a: `<b>${'ABCDE'[alt.indexOf(certa)]}.</b> ${res}`, e }
 }
 
 /** Prova no padrão do ENEM: objetivas criadas e, depois, as questões antigas */
 export function montarEnem(chave) {
-  // 1º ano: todas as antigas; 2º: médias e difíceis; 3º: só as difíceis (se não houver, as mais difíceis que existem)
+  const r = sorteio(`${chave}-enem`), criadas = ENEM[chave].map((q) => objetiva(r, q, '', 10, chave.startsWith('EF')))
+  const dados = (ids) => ids.map((id) => ({ id, ano: id.slice(0, 4), num: id.slice(5), gab: antigasEnem[id][0], res: antigasEnem[id][1] }))
+  // Ensino Fundamental: as antigas que o aluno do ano já consegue resolver, da mais fácil para a mais difícil
+  if (chave.startsWith('EF')) return { criadas, antigas: dados([...(habFund[chave] ?? [])].sort((x, y) => dificuldade[x] - dificuldade[y])) }
+  // Ensino Médio, 1º ano: todas as antigas; 2º: médias e difíceis; 3º: só as difíceis (se não houver, as mais difíceis que existem)
   const todas = habEnem[chave.slice(-3)] ?? [], corte = Math.min(Number(chave[0]), Math.max(...todas.map((id) => dificuldade[id])))
-  const r = sorteio(`${chave}-enem`)
-  return { criadas: ENEM[chave].map((q) => objetiva(r, q)), antigas: todas.filter((id) => dificuldade[id] >= corte).map((id) => ({ id, ano: id.slice(0, 4), num: id.slice(5), gab: antigasEnem[id][0], res: antigasEnem[id][1] })) }
+  return { criadas, antigas: dados(todas.filter((id) => dificuldade[id] >= corte)) }
 }
 
 /** Prova no padrão do PISM: objetivas e discursivas criadas, depois as questões antigas */
@@ -157,11 +167,14 @@ ${velhas.length ? `<h2>Questões antigas do PISM</h2><p class="fonte">Fonte: UFJ
 
 // largura em pixels a partir da qual a imagem ocupa a página toda (as outras vão em duas colunas, como na prova)
 const LARGA = 900
+/** recado para o aluno do Ensino Fundamental, antes das questões antigas */
+const convite = (ano, k) => `<b>${k > 1 ? 'Estas questões caíram' : 'Esta questão caiu'} de verdade no ENEM, a prova de quem está terminando o Ensino Médio. Com o que você já sabe, dá para resolver!${ano < 5 ? ' Peça a um adulto para ler o texto com você.' : ''}</b>`
 const paginaEnem = async (css, h, { criadas, antigas: velhas }, gab) => {
   const imagens = []
   for (const v of gab ? [] : velhas) {
-    const b = await readFile(new URL(`./enem/antigas/${v.id}.png`, import.meta.url)), [w, a] = [b.readUInt32BE(16), b.readUInt32BE(20)], larga = w > LARGA
-    const mm = Math.min(larga ? 172 : 84, ((larga ? 215 : 222) * w) / a)
+    const b = await readFile(new URL(`./enem/antigas/${v.id}.png`, import.meta.url)), [w, a] = [b.readUInt32BE(16), b.readUInt32BE(20)], grande = h.ano <= 3, larga = w > LARGA || grande
+    // para os menores, uma questão embaixo da outra, com letra maior
+    const mm = Math.min(w > LARGA ? 172 : grande ? 128 : 84, ((larga ? 215 : 222) * w) / a)
     imagens.push({ larga, alt: (mm * a) / w + 21, html: `<div class="velha"><div class="antiga">QUESTÃO ANTIGA DO ENEM: ${v.ano}, nº ${v.num}</div><img src="data:image/png;base64,${b.toString('base64')}" alt="ENEM ${v.ano}, questão ${v.num}" style="width:${mm.toFixed(1)}mm"></div>` })
   }
   // encaixa as imagens nas páginas, na ordem das provas: as largas em cima e as outras em duas colunas
@@ -178,9 +191,9 @@ const paginaEnem = async (css, h, { criadas, antigas: velhas }, gab) => {
   return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>${h.codigo} ${h.titulo}: ENEM${gab ? ' (gabarito)' : ''}</title><style>${css}
 .duas{display:grid;grid-template-columns:1fr 1fr;gap:8mm}.folha+.folha,.secao{break-before:page}.velha{margin:0 0 9mm}.res{margin:0 0 4mm;font-size:11.5pt;break-inside:avoid}.velha:last-child{margin-bottom:0}.velha img{display:block}.velha .antiga{font-size:9pt}</style></head><body class="a${h.ano} ${gab ? 'gab' : ''}">
 <header><div class="marca">SmartMatICA<small>math.smartmatica.com</small></div>${gab ? '<div class="dados">Para conferir depois de tentar</div>' : '<div class="dados"><span>Nome: <span class="lac" style="width:62mm"></span></span><span>Data: ____/____/______</span></div>'}</header>
-<h1>${gab ? 'Gabarito ENEM' : 'ENEM'}: ${h.titulo}</h1><p class="sub">${h.codigo}, ${h.nomeAno}. Questões no padrão do ENEM.</p>
+<h1>${gab ? 'Gabarito ENEM' : 'ENEM'}: ${h.titulo}</h1><p class="sub">${h.codigo}, ${h.nomeAno ?? `${h.ano}º ano`}. Questões no padrão do ENEM.</p>
 <h2>Questões criadas no padrão do ENEM</h2><ol class="qs">${criadas.map((q) => `<li>${gab ? q.a : q.q + `<div style="height:${q.e}mm"></div>`}</li>`).join('')}</ol>
-${velhas.length ? `<h2${gab ? '' : ' class="secao"'}>Questões antigas do ENEM</h2><p class="fonte">Fonte: Inep, provas do ENEM de 2020 a 2026, 2º dia, caderno 5 (amarelo). O número é o da questão nesse caderno.${gab ? ' As resoluções são da SmartMatICA.' : ''}</p>${gab ? velhas.map((v) => `<p class="res"><b>ENEM ${v.ano}, nº ${v.num}.</b> Gabarito oficial: <b>${v.gab}</b>. ${v.res}</p>`).join('') : folhas.map((f) => `<div class="folha">${f}</div>`).join('')}` : ''}</body></html>`
+${velhas.length ? `<h2${gab ? '' : ' class="secao"'}>Questões antigas do ENEM</h2><p class="fonte">Fonte: Inep, provas do ENEM de 2020 a 2026, 2º dia, caderno 5 (amarelo). O número é o da questão nesse caderno.${gab ? ' As resoluções são da SmartMatICA.' : h.ano < 10 ? ` ${convite(h.ano, velhas.length)}` : ''}</p>${gab ? velhas.map((v) => `<p class="res"><b>ENEM ${v.ano}, nº ${v.num}.</b> Gabarito oficial: <b>${v.gab}</b>. ${v.res}</p>`).join('') : folhas.map((f) => `<div class="folha">${f}</div>`).join('')}` : ''}</body></html>`
 }
 
 const opcoesPdf = (rodape) => ({ format: 'A4', printBackground: true, tagged: true, outline: false, displayHeaderFooter: true, headerTemplate: '<i></i>', footerTemplate: `<div style="font:8px DejaVu Sans;width:100%;padding:0 16mm;display:flex;justify-content:space-between;color:#444"><span>${rodape}</span><span>página <span class="pageNumber"></span> de <span class="totalPages"></span></span></div>`, margin: { top: '13mm', bottom: '16mm', left: '16mm', right: '16mm' } })

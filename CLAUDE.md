@@ -3,6 +3,7 @@
 Site de listas de exercícios em PDF para o Ensino Fundamental e o Ensino Médio, organizado por ano escolar e por habilidade da BNCC. A criança escolhe o assunto, baixa a lista, imprime e confere no gabarito.
 
 - 247 habilidades (1º ao 9º ano), cada uma com 6 listas e 6 gabaritos: listas 1 e 2 Aquecimento, 3 e 4 Prática, 5 e 6 Desafio.
+- Ensino Fundamental: as 247 habilidades têm seis listas e PDF do ENEM.
 - Ensino Médio: as mesmas 43 habilidades (EM13MAT101 a EM13MAT511) se repetem nos três anos, em `/1-ano-medio` a `/3-ano-medio`. O 1º ano tem listas, PDF do PISM e PDF do ENEM; o 2º e o 3º têm só o PDF do ENEM, e as listas estão em preparação.
 - Responda e escreva em português do Brasil. Textos do site e das questões usam linguagem simples, para crianças.
 - A página principal (smartmatica.com) é outro repositório, na pasta `../home`. O texto dos cursos fica em `../home/src/cursos.js`.
@@ -16,6 +17,8 @@ npm run build             # gera dist/ e uma página HTML por rota
 npm run preview           # abre a versão final
 npm run pdfs EF07MA08     # gera os PDFs só das habilidades citadas (aceita várias)
 npm run pdfs EM13MAT302   # Ensino Médio: gera as listas, o PDF do PISM e o do ENEM
+npm run pdfs EF06MA16 -- --so=enem     # só o PDF do ENEM de uma habilidade do Fundamental
+node scripts/enem/mapa.mjs             # refaz a planilha do mapa do ENEM no Fundamental
 npm run pdfs EM13MAT302 -- --so=enem   # só o PDF do ENEM (ou --so=pism, --so=listas), nos três anos
 npm run pdfs 2-ano-medio/EM13MAT302    # só o 2º ano
 npm run pdfs              # gera TODOS os PDFs: evite, muda milhares de arquivos
@@ -46,6 +49,9 @@ node --input-type=module -e "import { montar } from './scripts/gerar-pdfs.mjs'; 
 | `scripts/pism/antigas.mjs` e `antigas/` | Gabarito, resolução e imagem das questões antigas do PISM |
 | `scripts/enem/medio1.mjs` e `medio1b.mjs` | Questões no padrão do ENEM criadas para cada habilidade (101 a 316 e 401 a 511) |
 | `scripts/enem/medio2.mjs` e `medio3.mjs` | Questões no padrão do ENEM criadas para o 2º e o 3º ano |
+| `scripts/enem/fund1.mjs`, `fund2.mjs` e `fund3.mjs` | Questões no padrão do ENEM criadas para o Fundamental: 1º ao 3º, 4º ao 6º e 7º ao 9º ano |
+| `scripts/enem/fundamental.mjs` | Questões antigas do ENEM que o aluno de cada ano do Fundamental já consegue resolver |
+| `scripts/enem/mapa-fundamental.csv` | O mesmo mapa em planilha. Escrito por `mapa.mjs` |
 | `scripts/enem/dificuldade.mjs` | Dificuldade de cada questão antiga do ENEM: 1, 2 ou 3 |
 | `scripts/enem/habilidades.mjs` | Questões antigas do ENEM que treinam cada habilidade |
 | `scripts/enem/antigas.mjs` e `antigas/` | Gabarito, resolução e imagem das questões antigas do ENEM |
@@ -95,6 +101,7 @@ ENEM:
 
 - Em `scripts/enem/medio1.mjs` e `medio1b.mjs`, cada questão é `[enunciado, certa, [4 erradas], resolução]`. São sempre objetivas, com uma situação antes da pergunta. Não escreva letras: o gerador ordena ou mistura as alternativas.
 - A dificuldade cresce com o ano: no 2º, as questões criadas têm mais etapas que as do 1º; no 3º, juntam mais de um assunto. Das antigas, o 1º ano recebe todas, o 2º, as médias e difíceis, e o 3º, só as difíceis (se a habilidade não tiver nenhuma, entram as mais difíceis que existem).
+- No Fundamental, as erradas vão em um só texto, separadas por `|`: `[enunciado, certa, 'errada|errada|errada|errada', resolução]`. São 2 questões criadas por habilidade, ou 3 quando não há questão antiga. Uma questão antiga só entra em um ano se o aluno já estudou tudo o que ela pede.
 - Id de questão antiga: `2023-137` é a questão 137 do caderno 5 (amarelo) do 2º dia de 2023. No PDF ela sai como imagem da prova, com o selo “QUESTÃO ANTIGA DO ENEM”. Nunca marque como antiga uma questão criada, e não use questões anuladas.
 - Para incluir uma prova nova: recorte cada questão em PNG (200 dpi, colorido quando a cor importa) em `antigas/`, registre o gabarito oficial e a resolução em `antigas.mjs` classifique em `dificuldade.mjs` e cite o id em `habilidades.mjs`. Imagens com mais de 900 px de largura ocupam a página toda; as outras saem em duas colunas.
 
