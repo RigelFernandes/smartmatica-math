@@ -17,9 +17,9 @@ export default function Inicio() {
             <ol className="regua" aria-label={`Anos do ${e.nome}`}>
               {e.anos.map((a) => (
                 <li key={a.id}>
-                  <Link to={a.rota} className={a.comListas ? 'pronto' : ''}>
+                  <Link to={a.rota} className={a.comListas || a.comEnem ? 'pronto' : ''}>
                     <strong>{a.ano}º</strong>
-                    <span>{a.comListas ? `${a.comListas} assuntos com listas` : 'listas em preparação'}</span>
+                    <span>{a.comListas ? `${a.comListas} assuntos com listas` : a.comEnem ? `${a.comEnem} assuntos com questões do ENEM` : 'listas em preparação'}</span>
                   </Link>
                 </li>
               ))}

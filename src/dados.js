@@ -24,6 +24,7 @@ const criarAno = (ano, id, nome, unidades) => {
     rota: `/${id}`,
     habilidades: hs,
     comListas: hs.filter((h) => h.listas.length).length,
+    comEnem: hs.filter((h) => h.enem).length,
     unidades: unidades.map((u) => ({ nome: u, habilidades: hs.filter((h) => h.unidade === u) })).filter((u) => u.habilidades.length),
   }
 }

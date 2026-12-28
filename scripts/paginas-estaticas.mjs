@@ -14,8 +14,8 @@ const rotas = [
   ...bncc.map((h) => ({ r: `${h.ano}-ano/${h.codigo}`, t: `${h.titulo} (${h.codigo})`, d: h.texto })),
   ...[1, 2, 3].flatMap((a) => [
     { r: `${a}-ano-medio`, t: `Matemática do ${a}º ano do Ensino Médio`, d: `Assuntos de matemática do ${a}º ano do Ensino Médio, de acordo com a BNCC.` },
-    // o 2º e o 3º ainda não têm listas próprias: os buscadores recebem o 1º como endereço principal
-    ...medio.map((h) => ({ r: `${a}-ano-medio/${h.codigo}`, principal: `1-ano-medio/${h.codigo}`, t: `${h.titulo} (${h.codigo})`, d: h.texto })),
+    // cada ano tem os seus PDFs, por isso cada página é o seu próprio endereço principal
+    ...medio.map((h) => ({ r: `${a}-ano-medio/${h.codigo}`, t: `${h.titulo} (${h.codigo}), ${a}º ano do Ensino Médio`, d: h.texto })),
   ]),
 ]
 for (const { r, t, d, principal = r } of rotas) {

@@ -1,7 +1,8 @@
 // Gera as listas de exercícios e os gabaritos em PDF.
 //   npm run pdfs              todas as habilidades com gerador
 //   npm run pdfs EF06MA16     só as habilidades citadas
-//   npm run pdfs EM13MAT302   listas, PDF do PISM e PDF do ENEM (1º ano do Ensino Médio)
+//   npm run pdfs EM13MAT302   Ensino Médio, nos três anos: listas e PDF do PISM (1º ano) e PDF do ENEM (todos)
+//   npm run pdfs 2-ano-medio/EM13MAT302   só um dos anos
 //   npm run pdfs EM13MAT302 -- --so=enem   só o PDF do ENEM (ou --so=pism, --so=listas)
 // Precisa do Google Chrome instalado (ou CHROME=/caminho/do/chrome).
 import { mkdir, writeFile, readFile } from 'node:fs/promises'
@@ -26,6 +27,9 @@ import pism1 from './pism/modulo1.mjs'
 import antigas from './pism/antigas.mjs'
 import enem1a from './enem/medio1.mjs'
 import enem1b from './enem/medio1b.mjs'
+import enem2 from './enem/medio2.mjs'
+import enem3 from './enem/medio3.mjs'
+import dificuldade from './enem/dificuldade.mjs'
 import antigasEnem from './enem/antigas.mjs'
 import habEnem from './enem/habilidades.mjs'
 
@@ -33,7 +37,7 @@ import habEnem from './enem/habilidades.mjs'
 export const MEDIO1 = '1-ano-medio'
 const doMedio = (serie, o) => Object.fromEntries(Object.entries(o).map(([k, g]) => [`${serie}/EM13MAT${k}`, g]))
 export const PISM = doMedio(MEDIO1, pism1)
-export const ENEM = doMedio(MEDIO1, { ...enem1a, ...enem1b })
+export const ENEM = { ...doMedio(MEDIO1, { ...enem1a, ...enem1b }), ...doMedio('2-ano-medio', enem2), ...doMedio('3-ano-medio', enem3) }
 export const GERADORES = { ...ano1, ...ano2, ...ano3, ...ano4, ...ano5, ...ano7, ...ano8, ...ano9, ...numeros, ...algebraGeometria, ...medidasEstatistica, ...doMedio(MEDIO1, { ...medio1a, ...medio1b }) }
 export const NIVEIS = ['Aquecimento', 'Prática', 'Desafio']
 const LISTAS = 6 // duas por nível
@@ -107,8 +111,10 @@ function objetiva(r, [q, certa, erradas, res], selo = '', e = 10) {
 
 /** Prova no padrão do ENEM: objetivas criadas e, depois, as questões antigas */
 export function montarEnem(chave) {
+  // 1º ano: todas as antigas; 2º: médias e difíceis; 3º: só as difíceis (se não houver, as mais difíceis que existem)
+  const todas = habEnem[chave.slice(-3)] ?? [], corte = Math.min(Number(chave[0]), Math.max(...todas.map((id) => dificuldade[id])))
   const r = sorteio(`${chave}-enem`)
-  return { criadas: ENEM[chave].map((q) => objetiva(r, q)), antigas: (habEnem[chave.slice(-3)] ?? []).map((id) => ({ id, ano: id.slice(0, 4), num: id.slice(5), gab: antigasEnem[id][0], res: antigasEnem[id][1] })) }
+  return { criadas: ENEM[chave].map((q) => objetiva(r, q)), antigas: todas.filter((id) => dificuldade[id] >= corte).map((id) => ({ id, ano: id.slice(0, 4), num: id.slice(5), gab: antigasEnem[id][0], res: antigasEnem[id][1] })) }
 }
 
 /** Prova no padrão do PISM: objetivas e discursivas criadas, depois as questões antigas */
@@ -183,7 +189,7 @@ if (process.argv[1] === new URL(import.meta.url).pathname || process.argv[1]?.en
   const bncc = JSON.parse(await readFile(new URL('../src/data/bncc.json', import.meta.url)))
   const medio = JSON.parse(await readFile(new URL('../src/data/bncc-medio.json', import.meta.url)))
   const so = process.argv.find((a) => a.startsWith('--so='))?.slice(5), faz = (x) => !so || so === x
-  const pedidos = process.argv.slice(2).filter((a) => !a.startsWith('--')), codigos = Object.keys(GERADORES).filter((c) => !pedidos.length || pedidos.includes(c) || pedidos.includes(c.split('/').pop()))
+  const pedidos = process.argv.slice(2).filter((a) => !a.startsWith('--')), codigos = [...new Set([...Object.keys(GERADORES), ...Object.keys(ENEM)])].filter((c) => !pedidos.length || pedidos.includes(c) || pedidos.includes(c.split('/').pop()))
   const arqManifesto = new URL('../src/data/listas.json', import.meta.url)
   const manifesto = JSON.parse(await readFile(arqManifesto, 'utf8').catch(() => '{}'))
   const arqPism = new URL('../src/data/pism.json', import.meta.url)
@@ -195,10 +201,10 @@ if (process.argv[1] === new URL(import.meta.url).pathname || process.argv[1]?.en
   const contar = (pdf) => (Buffer.from(pdf).toString('latin1').match(/\/Type\s*\/Page\b/g) ?? []).length
   for (const chave of codigos) {
     const codigo = chave.split('/').pop()
-    const h = chave === codigo ? bncc.find((x) => x.codigo === codigo) : { ...medio.find((x) => x.codigo === codigo), ano: 10, nomeAno: '1º ano do Ensino Médio' }
+    const h = chave === codigo ? bncc.find((x) => x.codigo === codigo) : { ...medio.find((x) => x.codigo === codigo), ano: 10, nomeAno: `${chave[0]}º ano do Ensino Médio` }
     const dir = new URL(`../public/pdfs/${chave}/`, import.meta.url)
     await mkdir(dir, { recursive: true })
-    if (faz('listas')) {
+    if (GERADORES[chave] && faz('listas')) {
       // listas de 7 em diante são manuais e ficam preservadas
       const manuais = (manifesto[chave] ?? []).filter((x) => x.lista > LISTAS)
       manifesto[chave] = []

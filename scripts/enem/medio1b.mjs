@@ -6,7 +6,7 @@ import { caixa } from '../exercicios/medio1b.mjs'
 const it = (s) => `<i class="v">${s}</i>`
 const x = it('x'), t = it('t'), n = it('n')
 /** histograma: [início, passo, frequências] */
-const histo = (ini, passo, f, eixo) => { const m = Math.max(...f), H = 110, u = H / m, b = 38; return svg(60 + f.length * b, 164, Array.from({ length: Math.floor(m / 2) + 1 }, (_, i) => `<path d="M40 ${124 - 2 * i * u}H${46 + f.length * b}" stroke="#d4d4d4"/><text x="34" y="${128 - 2 * i * u}" text-anchor="end" class="p">${2 * i}</text>`).join('') + f.map((v, i) => pol([[40 + i * b, 124], [40 + (i + 1) * b, 124], [40 + (i + 1) * b, 124 - v * u], [40 + i * b, 124 - v * u]])).join('') + [...f, 0].map((_, i) => tx(40 + i * b, 139, ini + i * passo, 'class="p"')).join('') + ln(40, 124, 50 + f.length * b, 124) + ln(40, 8, 40, 124) + tx(40 + (f.length * b) / 2, 156, eixo, 'class="p"')) }
+export const histo = (ini, passo, f, eixo) => { const m = Math.max(...f), H = 110, u = H / m, b = 38; return svg(60 + f.length * b, 164, Array.from({ length: Math.floor(m / 2) + 1 }, (_, i) => `<path d="M40 ${124 - 2 * i * u}H${46 + f.length * b}" stroke="#d4d4d4"/><text x="34" y="${128 - 2 * i * u}" text-anchor="end" class="p">${2 * i}</text>`).join('') + f.map((v, i) => pol([[40 + i * b, 124], [40 + (i + 1) * b, 124], [40 + (i + 1) * b, 124 - v * u], [40 + i * b, 124 - v * u]])).join('') + [...f, 0].map((_, i) => tx(40 + i * b, 139, ini + i * passo, 'class="p"')).join('') + ln(40, 124, 50 + f.length * b, 124) + ln(40, 8, 40, 124) + tx(40 + (f.length * b) / 2, 156, eixo, 'class="p"')) }
 
 export default {
   401: [

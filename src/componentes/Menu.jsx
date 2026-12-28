@@ -28,7 +28,7 @@ export default function Menu({ aberto }) {
                 <li key={a.id}>
                   <button className="ano" aria-expanded={exp} aria-controls={`itens-${a.id}`} onClick={() => setAno(exp ? null : a.id)}>
                     <span>{a.ano}º ano</span>
-                    <small>{a.comListas ? 'com listas' : 'em preparação'}</small>
+                    <small>{a.comListas ? 'com listas' : a.comEnem ? 'com ENEM' : 'em preparação'}</small>
                   </button>
                   {exp && (
                     <div id={`itens-${a.id}`} className="itens">

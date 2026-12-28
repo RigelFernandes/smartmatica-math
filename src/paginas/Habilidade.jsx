@@ -63,7 +63,7 @@ export default function Habilidade() {
 
       <section className="bloco">
         <h2>Listas para imprimir</h2>
-        {!h.listas.length && <p className="vazio">As seis listas deste assunto estão em preparação. Elas vão aparecer aqui, com gabarito.</p>}
+        {!h.listas.length && <p className="vazio">As seis listas deste assunto estão em preparação. Elas vão aparecer aqui, com gabarito.{h.enem && ' As questões do ENEM já estão prontas, no fim da página.'}</p>}
         {Object.entries(NIVEIS).map(([nivel, texto]) => (
           <div className="nivel" key={nivel}>
             <div><h3>{nivel}</h3><p>{texto}</p></div>
@@ -88,7 +88,7 @@ export default function Habilidade() {
           </div>
         ))}
         {PROVAS.filter(([id]) => h[id]).map(([id, nome]) => <Prova key={id} h={h} id={id} nome={nome} />)}
-        {h.listas.length > 0 && <p className="nota">Imprima em folha A4, com tamanho real (100%), para que as medidas das figuras fiquem certas.</p>}
+        {(h.listas.length > 0 || h.enem) && <p className="nota">Imprima em folha A4, com tamanho real (100%), para que as medidas das figuras fiquem certas.</p>}
       </section>
 
       <nav className="passos" aria-label="Outros assuntos">
