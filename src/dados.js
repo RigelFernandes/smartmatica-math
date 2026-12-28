@@ -31,8 +31,8 @@ const criarAno = (ano, id, nome, unidades) => {
 
 const COMPETENCIAS = [...new Set(medio.map((h) => h.unidade))]
 export const etapas = [
-  { nome: 'Ensino Fundamental', anos: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((a) => criarAno(a, `${a}-ano`, `${a}º ano`, ORDEM)) },
-  { nome: 'Ensino Médio', anos: [1, 2, 3].map((a) => criarAno(a, `${a}-ano-medio`, `${a}º ano do Ensino Médio`, COMPETENCIAS)) },
+  { id: 'ensino-fundamental', rota: '/ensino-fundamental', nome: 'Ensino Fundamental', anos: [1, 2, 3, 4, 5, 6, 7, 8, 9].map((a) => criarAno(a, `${a}-ano`, `${a}º ano`, ORDEM)) },
+  { id: 'ensino-medio', rota: '/ensino-medio', nome: 'Ensino Médio', anos: [1, 2, 3].map((a) => criarAno(a, `${a}-ano-medio`, `${a}º ano do Ensino Médio`, COMPETENCIAS)) },
 ]
 export const anos = etapas.flatMap((e) => e.anos)
 

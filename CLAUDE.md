@@ -39,6 +39,7 @@ node --input-type=module -e "import { montar } from './scripts/gerar-pdfs.mjs'; 
 | `src/data/bncc.json` | Habilidades: `codigo`, `ano`, `titulo` (curto e fácil), `unidade`, `objetos`, `texto` (oficial da BNCC, não alterar) |
 | `src/data/bncc-medio.json` | Habilidades do Ensino Médio: `codigo`, `titulo`, `unidade` (competência específica), `texto` (oficial da BNCC, não alterar) |
 | `src/data/listas.json` | Listas que aparecem no site. Escrito pelo gerador |
+| `src/oportunidades.js` | Provas e olimpíadas das páginas `/ensino-fundamental` e `/ensino-medio`. Atualize o campo `aqui` quando sair material novo |
 | `src/paginas/`, `src/componentes/`, `src/estilo.css` | Páginas, menu, busca e estilo |
 | `public/pdfs/<CODIGO>/` | `<CODIGO>-lista-N.pdf` e `<CODIGO>-lista-N-gabarito.pdf` |
 | `scripts/gerar-pdfs.mjs` | Monta as listas em HTML e imprime em PDF pelo Chrome |

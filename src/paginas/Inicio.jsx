@@ -13,7 +13,7 @@ export default function Inicio() {
         <p>Cada assunto traz a habilidade da BNCC que você vai praticar e listas de exercícios em PDF, com gabarito para conferir depois.</p>
         {etapas.map((e) => (
           <div className="etapa" key={e.nome}>
-            <h2>{e.nome}</h2>
+            <h2><Link to={e.rota}>{e.nome}</Link></h2>
             <ol className="regua" aria-label={`Anos do ${e.nome}`}>
               {e.anos.map((a) => (
                 <li key={a.id}>

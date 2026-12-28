@@ -10,6 +10,8 @@ const medio = JSON.parse(await readFile(new URL('../src/data/bncc-medio.json', i
 const e = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 
 const rotas = [
+  { r: 'ensino-fundamental', t: 'Ensino Fundamental: método e oportunidades', d: 'Conheça o método SmartMatICA e as provas para tentar no Ensino Fundamental: olimpíadas de matemática, Colégio Pedro II e Colégio Militar.' },
+  { r: 'ensino-medio', t: 'Ensino Médio: método e oportunidades', d: 'Conheça o método SmartMatICA e as provas para tentar no Ensino Médio: PISM, ENEM, UERJ, ITA, IME, AFA, EsPCEx, Escola Naval e olimpíadas.' },
   ...[1, 2, 3, 4, 5, 6, 7, 8, 9].map((a) => ({ r: `${a}-ano`, t: `Matemática do ${a}º ano`, d: `Assuntos de matemática do ${a}º ano do Ensino Fundamental, de acordo com a BNCC.` })),
   ...bncc.map((h) => ({ r: `${h.ano}-ano/${h.codigo}`, t: `${h.titulo} (${h.codigo})`, d: h.texto })),
   ...[1, 2, 3].flatMap((a) => [

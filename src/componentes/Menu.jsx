@@ -20,7 +20,7 @@ export default function Menu({ aberto }) {
     <nav id="menu" className={aberto ? 'menu aberto' : 'menu'} aria-label="Anos escolares">
       {etapas.map((e) => (
         <section key={e.nome}>
-          <h2>{e.nome}</h2>
+          <h2><NavLink to={e.rota}>{e.nome} <small>método e provas</small></NavLink></h2>
           <ul aria-label={e.nome}>
             {e.anos.map((a) => {
               const exp = ano === a.id

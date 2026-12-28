@@ -44,7 +44,11 @@ button, input { font: inherit; color: inherit; }
 /* corpo e menu */
 .corpo { display: grid; grid-template-columns: 330px minmax(0, 1fr); }
 .menu { position: sticky; top: 64px; height: calc(100vh - 64px); height: calc(100dvh - 64px); overflow-y: auto; background: var(--amarelo); padding: 12px 0 40px; scrollbar-color: var(--berinjela) transparent; }
-.menu h2 { padding: 16px 24px 8px; font-size: 1rem; }
+.menu h2 { font-size: 1rem; }
+.menu h2 a { display: flex; justify-content: space-between; align-items: center; min-height: 48px; padding: 8px 24px; }
+.menu h2 small { font: 400 0.82rem/1.2 var(--texto); }
+.menu h2 a:hover { background: #ffdf6e; }
+.menu h2 a.active { background: var(--berinjela); color: #fff; }
 .menu > section + section { margin-top: 16px; border-top: 3px solid var(--berinjela); }
 .ano { display: flex; justify-content: space-between; align-items: baseline; width: 100%; min-height: 52px; padding: 12px 24px; border: 0; background: none; text-align: left; cursor: pointer; font: 700 1.25rem/1.2 var(--display); }
 .ano small { font: 400 0.82rem/1.2 var(--texto); }
@@ -72,6 +76,7 @@ main { outline: 0; padding-bottom: 72px; }
 
 .regua { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 4px; margin-top: 12px; }
 .etapa { margin-top: 32px; }
+.abre > .regua { margin-top: 28px; }
 .regua a { display: flex; flex-direction: column; justify-content: space-between; min-height: 132px; padding: 14px 16px; background: #fff; text-decoration: none; font-size: 0.88rem; line-height: 1.35; }
 .regua strong { font: 800 2.6rem/1 var(--display); }
 .regua a:hover { background: #ffe58a; }
@@ -98,6 +103,16 @@ main { outline: 0; padding-bottom: 72px; }
 .nivel .lista span { font-size: 0.86rem; color: #f0e4f4; }
 .nivel .prevista { display: flex; flex: 1; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 16px; max-width: 460px; min-height: 48px; margin: 0; padding: 10px 18px; border: 2px dashed #a893b0; font-size: 1rem; }
 .nivel .prevista span { font-size: 0.86rem; }
+.nivel .provas li { display: block; }
+.nivel .provas li + li { margin-top: 28px; }
+.provas h4 { margin: 0; font: 700 1.15rem/1.3 var(--display); }
+.nivel .provas p { font-size: 1rem; color: inherit; }
+.nivel .provas li a { display: inline; padding: 0; }
+.intro { margin-top: 12px; }
+.metodo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 28px 40px; margin-top: 28px; counter-reset: passo; }
+.metodo li { counter-increment: passo; position: relative; padding-left: 52px; }
+.metodo li::before { content: counter(passo); position: absolute; left: 0; top: -4px; width: 36px; height: 36px; background: var(--berinjela); color: var(--amarelo); font: 800 1.2rem/36px var(--display); text-align: center; }
+.metodo p { margin-top: 6px; }
 .nota { margin-top: 20px; font-size: 0.92rem; color: #5f4a68; }
 .vazio { margin-top: 16px; padding: 24px; background: var(--amarelo-claro); }
 .passos { display: flex; justify-content: space-between; gap: 24px; padding: 48px clamp(20px, 5vw, 72px) 0; }
